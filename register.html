@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gridiron Athletic Club | Membership Registration</title>
+  <link rel="icon" href="./favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="./images/logo.png" alt="Gridiron Athletic Club logo" class="logo">
+        <div>
+          <h1 class="site-title">Gridiron Athletic Club</h1>
+          <p class="tagline">Football & field conditioning</p>
+        </div>
+      </div>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link">About Us</a></li>
+          <li><a href="./register.html" class="nav-link active" aria-current="page">Membership</a></li>
+          <li><a href="./creativity.html" class="nav-link">Creativity</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-banner">
+      <figure class="hero-figure">
+        <img src="./images/gym-floor.jpg" alt="Athlete pushing a weighted sled on indoor turf" class="hero-img">
+        <figcaption>Reserve your spot at the sled push station and start your conditioning block today.</figcaption>
+      </figure>
+    </section>
+
+    <section class="register-grid">
+      <div class="card">
+        <h2>Registration Form</h2>
+        <div id="error-summary" class="error-summary hidden" role="alert"></div>
+        <div id="success-message" class="success-message hidden" role="status"></div>
+
+        <form id="registration-form" novalidate>
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input type="text" id="full-name" name="fullName" placeholder="e.g., Jordan Rivera" required>
+              <span class="field-error" id="full-name-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jordan@example.com" required>
+              <span class="field-error" id="email-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="555-123-4567" required>
+              <span class="field-error" id="phone-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="age">Age (16–99)</label>
+              <input type="number" id="age" name="age" min="16" max="99" placeholder="22" required>
+              <span class="field-error" id="age-error"></span>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Membership Details</legend>
+
+            <div class="form-group">
+              <label for="membership-type">Membership Type</label>
+              <select id="membership-type" name="membershipType" required>
+                <option value="">-- Select a plan --</option>
+                <option value="basic">Basic ($49/mo)</option>
+                <option value="premium">Premium ($89/mo)</option>
+                <option value="student">Student ($35/mo)</option>
+                <option value="family">Family ($129/mo)</option>
+              </select>
+              <p id="plan-price-preview" class="price-preview"></p>
+              <span class="field-error" id="membership-type-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="start-date">Preferred Start Date</label>
+              <input type="date" id="start-date" name="startDate" required>
+              <span class="field-error" id="start-date-error"></span>
+            </div>
+
+            <div class="form-group">
+              <span class="group-label">Preferred Workout Time</span>
+              <div class="radio-group">
+                <label class="inline-label">
+                  <input type="radio" name="workoutTime" value="morning" id="time-morning"> Morning
+                </label>
+                <label class="inline-label">
+                  <input type="radio" name="workoutTime" value="afternoon" id="time-afternoon"> Afternoon
+                </label>
+                <label class="inline-label">
+                  <input type="radio" name="workoutTime" value="evening" id="time-evening"> Evening
+                </label>
+              </div>
+              <span class="field-error" id="workout-time-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="fitness-goals">Fitness Goals</label>
+              <textarea id="fitness-goals" name="fitnessGoals" rows="4"
+                placeholder="Describe your speed, strength, or conditioning goals (at least 10 characters)..."
+                required></textarea>
+              <span class="field-error" id="fitness-goals-error"></span>
+            </div>
+          </fieldset>
+
+          <div class="form-group checkbox-group">
+            <label class="inline-label">
+              <input type="checkbox" id="terms" name="terms" required>
+              I accept the membership terms & conditions
+            </label>
+            <span class="field-error" id="terms-error"></span>
+          </div>
+
+          <button type="submit" class="btn">Join Now</button>
+        </form>
+      </div>
+
+      <aside class="card plans-card">
+        <h2>Plans & Policies</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Price</th>
+              <th scope="col">Includes / Policy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Basic</th>
+              <td>$49/mo</td>
+              <td>Turf & weight room access. Cancel anytime with 30-day notice.</td>
+            </tr>
+            <tr>
+              <th scope="row">Premium</th>
+              <td>$89/mo</td>
+              <td>All Basic perks + speed/agility classes & 1 monthly evaluation.</td>
+            </tr>
+            <tr>
+              <th scope="row">Student</th>
+              <td>$35/mo</td>
+              <td>Valid student ID required. Full turf access; pause over breaks.</td>
+            </tr>
+            <tr>
+              <th scope="row">Family</th>
+              <td>$129/mo</td>
+              <td>Up to 4 household members. Shared class credits; 30-day notice.</td>
+            </tr>
+          </tbody>
+        </table>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Gridiron Athletic Club. All rights reserved.</p>
+      <p class="credits">
+        Image Credits: Sled push station photo by
+        <a href="https://unsplash.com/" target="_blank" rel="noopener">Photographer Name</a> on Unsplash (Unsplash
+        License).
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>

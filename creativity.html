@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gridiron Athletic Club | Creativity</title>
+  <link rel="icon" href="./favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="./images/logo.png" alt="Gridiron Athletic Club logo" class="logo">
+        <div>
+          <h1 class="site-title">Gridiron Athletic Club</h1>
+          <p class="tagline">Football & field conditioning</p>
+        </div>
+      </div>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link">About Us</a></li>
+          <li><a href="./register.html" class="nav-link">Membership</a></li>
+          <li><a href="./creativity.html" class="nav-link active" aria-current="page">Creativity</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-banner">
+      <h2>Workout of the Day Generator</h2>
+      <p>Use this tool before stepping onto the turf. Pick a focus area or keep it on All Drills, click <strong>Generate
+          Drill</strong>, and click again anytime for a different option.</p>
+    </section>
+
+    <section class="creativity-grid">
+      <div class="card">
+        <figure class="drill-figure">
+          <img src="./images/drill.jpg" alt="Marked sprint lane ready for field conditioning drills" class="drill-img">
+          <figcaption>Gridiron turf drill lane — always complete a 5-minute dynamic warmup first.</figcaption>
+        </figure>
+      </div>
+
+      <div class="card generator-card">
+        <h3>How to Use</h3>
+        <ol>
+          <li>Choose a drill category below.</li>
+          <li>Click the button to pull a randomized field drill.</li>
+          <li>Select again for a different option.</li>
+        </ol>
+
+        <div class="form-group">
+          <label for="drill-category">Focus Area</label>
+          <select id="drill-category">
+            <option value="all">All Drills</option>
+            <option value="speed">Speed & Acceleration</option>
+            <option value="agility">Agility & Cutting</option>
+            <option value="power">Sled & Power</option>
+          </select>
+        </div>
+
+        <button type="button" id="generate-drill-btn" class="btn">Generate Drill</button>
+
+        <div id="drill-output" class="drill-output" aria-live="polite">
+          <h3 id="drill-title">Ready to Train?</h3>
+          <p id="drill-meta" class="drill-meta">Category: — | Duration: —</p>
+          <p id="drill-instructions">Click “Generate Drill” to load your workout instructions.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Gridiron Athletic Club. All rights reserved.</p>
+      <p class="credits">
+        Image Credits: Sprint lane photo by
+        <a href="https://pexels.com/" target="_blank" rel="noopener">Photographer Name</a> on Pexels (Pexels License).
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>
